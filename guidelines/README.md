@@ -1,7 +1,7 @@
 Inspired by https://www.nature.com/articles/d41586-018-06167-w and the Parietal team guidelines.
 
 **Disclaimer**:
-This text is subject to changes so suggestions of improvements are more than welcome !
+This text is subject to changes, so suggestions of improvements are more than welcome !
 
 
 # General Policies
@@ -10,7 +10,7 @@ This text is subject to changes so suggestions of improvements are more than wel
 
 In France an academic job comes with the same benefits and rules than any work contract: social security, eligibility to unemployment benefits, but also office hours. Office hours are flexible, however to encourage lab interaction, try to be in during 'peak' hours -- e.g., between 10am and 5pm. Please also do your best to attend to the Monday [EPS seminar](https://imag.edu.umontpellier.fr/seminaires/seminaires-eps/) and let your supervisor know if you cannot. It is also a good idea to attend to other meetings whenever possible to help you think of broader impacts of your current work. Keep in mind that being in a lab is a good way of learning from others, helping others, building camaraderie, having fast and easy access to resources (and people) you need.
 
-P.I.s sometimes work at night and during the weekends. This means that you might sometimes receive emails or instant messages outside of normal working hours. We do not expect you to respond until you are back at work (you can ignore them, and you're welcome to systematically filter out professional messages on your preferred device outside working hours). We do not expect cases when we suddenly and urgently need something from you over the weekend (e.g., for a grant deadline or last minute talk preparation), but should we anticipate that happening, we will bring it up in advance so we can plan accordingly. All this said, we realize that being told you can ignore messages might not take away the stress of seeing messages if you check work email or instant messaging system in the evenings or on weekends. If our off-hours messages are unwelcome and cause distress, please talk to us, and we will be better at not bothering you during your time off.
+P.I.s sometimes work at night and during the weekends. This means that you might sometimes receive emails or instant messages outside of normal working hours. We do not expect you to respond until you are back at work (you can ignore them, and you're welcome to systematically filter out professional messages on your preferred device outside working hours). We do not expect cases when we suddenly and urgently need something from you over the weekend (e.g., for a grant deadline or last minute talk preparation), but should we anticipate that happening, we will bring it up in advance, so we can plan accordingly. All this said, we realize that being told you can ignore messages might not take away the stress of seeing messages if you check work email or instant messaging system in the evenings or on weekends. If our off-hours messages are unwelcome and cause distress, please talk to us, and we will be better at not bothering you during your time off.
 Holidays
 
 We are lucky in France to have a fair amount of holidays, so enjoy it! If you are a post-doc, Phd student or engineer you MUST take them before the end of your contract. Taking days off on a regular basis is important. It helps you to step back from work and in the end be more creative and productive. Taking holidays after deadlines is good, as rushes before deadlines are generally tiring and stressful. It is recommended to anticipate your days off (let's say at least a week before), although it is possible to do it at the last minute a day before if needed.
@@ -19,9 +19,9 @@ Last but not least, in case you cannot be in your office for a full day (because
 
 # Communication and Individual Meetings
 
-You'll find that my door is closed only when I am not in the office or I have an in-person or phone meeting. Whenever the door is open, please feel free to come in and ask brief questions or give quick updates. I will always have time for a spontaneous very brief discussion. If it's not a good time for a longer chat, I'll let you know. Just ask or write me to schedule time to discuss something that requires more time or thought.
+You'll find that my door is closed only when I am not in office, or when I have an in-person or phone meeting. Whenever the door is open, please feel free to come in and ask brief questions or give quick updates. I will always have time for a spontaneous very brief discussion. If it's not a good time for a longer chat, I'll let you know. Just ask or write me to schedule time to discuss something that requires more time or thought.
 
-You may text me directly (e.g. with Slack of Google Hangouts) with questions or comments that I would be able to answer quickly with a few words. During working hours, you can expect a quick response most of the time (whether they I am in office or not). When working with some member of the team you are also encouraged to use the #general slack channel to reach the entire group, or of course another group member directly, when appropriate. Anything that requires deeper thought or a longer discussion should be an e-mail or in-person meeting instead.
+You may text me directly (e.g. with Slack of Google Hangouts) with questions or comments that I would be able to answer quickly with a few words. During working hours, you can expect a quick response most of the time (whether I am in office or not). When working with some member of the team you are also encouraged to use the #general Mattermost channel to reach the entire group, or of course another group member directly, when appropriate. Anything that requires deeper thought or a longer discussion should be an e-mail or in-person meeting instead.
 
 You should meet me for an extended individual discussion on a regular basis.
 
@@ -60,7 +60,7 @@ In case you feel a conflict developing, with any of us or anyone you're expected
 
 # Communication
 
-We are mostly communicating using Slack http://salmonlab.slack.com and Mattermost https://mattermost.math.cnrs.fr/salmonlab/channels/general its open source alternative in the group.
+We are mostly communicating using Mattermost in the group.
 For visio-conferences you can use https://rendez-vous.renater.fr/ or https://meet.jit.si/.
 
 
@@ -75,11 +75,11 @@ https://twitter.com/13adh13/status/1406664117147123715
 # TeX / LaTeX
 
 TeX / LaTeX is mandatory when writing research in Mathematics, Computer Science or signal processing. A full [TeX / LaTeX section](../tex/README.md) is dedicated here.
-Among the useful tools a modern editor, say one that can handle **snippet** or multi-cursors, is recommended (like [VSCode](https://code.visualstudio.com/) or [Sublime Text](https://www.sublimetext.com/).
-On top of that useful tools connected to LaTeX include:
+Among the useful tools a modern editor, say one that can handle **snippet** or multi-cursors, is recommended (like [Positron](https://positron.posit.co/), [VSCode](https://code.visualstudio.com/) or [Sublime Text](https://www.sublimetext.com/)).
+On top of that, useful tools connected to LaTeX include:
 
-- https://www.tablesgenerator.com/ : to create LaTeX tables from copy/paste values or .csv files
-- Inkscape (see for more information in the [Inkscape](../inkscape/README.md) section): useful for sketching figures with, especially with the [TexText](https://inkscape.org/~jcwinkler/%E2%98%85textext) extension.
+- <https://www.tablesgenerator.com/> : to create LaTeX tables from copy/paste values or .csv files
+- Inkscape (more information in the [Inkscape](../inkscape/README.md) section): useful for sketching figures with, especially with the [TexText](https://inkscape.org/~jcwinkler/%E2%98%85textext) extension.
 
 
 # Coding (with Python or not)
