@@ -40,7 +40,8 @@ In developing your PhD proposal, you agreed on certain topics and objectives to 
 Please always submit on Hal + arXiv. Hal is mandatory for french institutions.
 Affiliation for IMAG should be as followed:
 
-IMAG, Université de Montpellier, CNRS, Montpellier, France
+IMAG, Univ Montpellier, CNRS, Inria, Montpellier, France
+
 
 # Conferences
 
@@ -48,7 +49,8 @@ You will identify me conferences that make sense for you to attend, but if you c
 
 # Deadline management
 
-You will have deadlines and you should anticipate them. Deadlines for NeurIPS, ICML, AISTATS, etc. or any other conference are known months in advance. So when submitting to a conference do not wait till the last minute to share the paper with me. It is likely that more than one paper is in the loop and I need many hours to help with writing and figure improvements. You are expected to send me one week before the deadline a full paper that can be realistically improved within one week. Of course, you are welcome to share the figures and results earlier than one week before the deadline.
+You will have deadlines and should anticipate them. Deadlines for NeurIPS, ICML, AISTATS, etc. or any other conference are known months in advance. So when submitting to a conference do not wait till the last minute to share the paper with me. It is likely that more than one paper is in the loop and I need many hours to help with writing and figure improvements. You are expected to send me one week before the deadline a full paper that can be realistically improved within one week. Of course, you are welcome to share the figures and results earlier than one week before the deadline.
+The same holds for applying to academic positions.
 
 # Difficulties?
 
@@ -87,9 +89,16 @@ See mostly section (XXX TODO)
 ## Reproducibility
 First, reproducibility is important: without it, knowledge is lost, and no science can be produced: <https://rr-france.github.io/bookrr/> (in French)
 
-# MOOC
+See for instance "50 years of datascience", D. Donoho, 2015 <https://courses.csail.mit.edu/18.337/2015/docs/50YearsDataScience.pdf>
+
+
+
+# Teaching
+
+
+- Shriram Krishnamurthi point of view on teaching and tips: <https://parentheticallyspeaking.org/articles/pedagogy-recommendations/>
 
 - How to teach with dyslexic students at university: https://www.fun-mooc.fr/fr/cours/etudiants-dyslexiques-dans-mon-amphi-comprendre-et-aider/
 
-Resources:
-- "50 years of datascience", D. Donoho, 2015 <https://courses.csail.mit.edu/18.337/2015/docs/50YearsDataScience.pdf>
+
+
